@@ -3,7 +3,7 @@
 
 Initializes a new instance of the <a href="2371be5c-cbe5-a5fe-dc04-a2a7ac9977c6">ScheduledTaskStartingEventArgs(T)</a> class with the specified task.
 
-**Namespace:**&nbsp;<a href="d33a669c-284c-a5f6-7523-48f6490eef18">NerdyDuck.Scheduler</a><br />**Assembly:**&nbsp;NerdyDuck.Scheduler (in NerdyDuck.Scheduler.dll) Version: 1.0.0.0 (1.0.0.0)
+**Namespace:**&nbsp;<a href="d33a669c-284c-a5f6-7523-48f6490eef18">NerdyDuck.Scheduler</a><br />**Assembly:**&nbsp;NerdyDuck.Scheduler (in NerdyDuck.Scheduler.dll) Version: 1.0.1.0 (1.0.1.0)
 
 ## Syntax
 

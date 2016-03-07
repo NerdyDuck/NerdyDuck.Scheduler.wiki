@@ -5,6 +5,7 @@
 - [An example](Example)
 - [Modifying the project](Develop)
 - [Version History](23ac6050-6fc6-421c-9e6c-b5aa9df44e9f)
+  - [Version 1.0.1](21b8ebba-abfa-48be-bfb6-cd62fddcc07a)
   - [Version 1.0.0](4fac9b80-285e-4966-9fc1-380f507960fc)
 - [Class reference](5b20c4af-3d0b-6210-deb8-8ffef3d05c10)
   - [NerdyDuck.Scheduler Namespace](d33a669c-284c-a5f6-7523-48f6490eef18)
