@@ -3,7 +3,7 @@
 
 Gets an arbitrary state object.
 
-**Namespace:**&nbsp;<a href="d33a669c-284c-a5f6-7523-48f6490eef18">NerdyDuck.Scheduler</a><br />**Assembly:**&nbsp;NerdyDuck.Scheduler (in NerdyDuck.Scheduler.dll) Version: 1.0.1.0 (1.0.1.0)
+**Namespace:**&nbsp;<a href="d33a669c-284c-a5f6-7523-48f6490eef18">NerdyDuck.Scheduler</a><br />**Assembly:**&nbsp;NerdyDuck.Scheduler (in NerdyDuck.Scheduler.dll) Version: 1.0.4
 
 ## Syntax
 

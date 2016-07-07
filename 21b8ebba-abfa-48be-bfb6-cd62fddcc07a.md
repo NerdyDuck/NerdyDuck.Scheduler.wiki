@@ -12,4 +12,4 @@ Switched IXmlSerializable interfaces in Schedule, ScheduledTask<T> and Scheduled
 
 
 #### Other Resources
-<a href="23ac6050-6fc6-421c-9e6c-b5aa9df44e9f">Version History</a><br />
+[23ac6050-6fc6-421c-9e6c-b5aa9df44e9f]<br />
